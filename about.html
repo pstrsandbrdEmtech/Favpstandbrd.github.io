@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Favorite Pastries and Breads</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        body {
+            background: linear-gradient(135deg, #fff5f5 0%, #f7f3f0 100%);
+            color: #5a4a42;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+
+        nav { 
+            position: sticky; top: 0; z-index: 1000;
+            display: flex; justify-content: center; padding: 1.5rem; 
+            background: rgba(255, 245, 245, 0.85);
+            backdrop-filter: blur(12px); border-bottom: 2px double #e8dcd8;
+        }
+
+        nav a { 
+            text-decoration: none; color: #b37d7d; margin: 0 25px; 
+            font-size: 0.8rem; letter-spacing: 3px; text-transform: uppercase;
+            transition: 0.3s;
+        }
+        
+        nav a:hover { color: #5a4a42; letter-spacing: 5px; }
+
+        .about-hero {
+            max-width: 800px; 
+            margin: 8rem auto; 
+            padding: 0 30px;
+            text-align: center; 
+            animation: fadeIn 1s ease-out;
+        }
+
+        .about-content h1 {
+            font-family: 'Playfair Display', serif; 
+            font-size: 3.5rem;
+            color: #b37d7d; 
+            font-style: italic; 
+            margin-bottom: 2.5rem;
+            line-height: 1.1;
+        }
+
+        .about-content p {
+            font-size: 1.2rem; 
+            color: #6b5b54; 
+            margin-bottom: 2rem;
+        }
+
+        .mission-section {
+            background: rgba(255, 255, 255, 0.6);
+            padding: 5rem 0; 
+            margin: 5rem 0;
+            border-top: 1px solid #e8dcd8; 
+            border-bottom: 1px solid #e8dcd8;
+        }
+
+        .mission-container {
+            max-width: 1000px; 
+            margin: 0 auto; 
+            text-align: center; 
+            padding: 0 30px;
+        }
+
+        .mission-container h2 {
+            font-family: 'Playfair Display', serif; 
+            color: #b37d7d;
+            font-size: 2.5rem; 
+            margin-bottom: 2.5rem; 
+            font-style: italic;
+        }
+
+        .features-grid {
+            display: grid; 
+            grid-template-columns: 1fr 1fr 1fr; 
+            gap: 40px;
+            margin-top: 3rem;
+        }
+
+        .feature-item h4 {
+            font-family: 'Playfair Display', serif; 
+            color: #5a4a42;
+            margin-bottom: 15px; 
+            font-size: 1.4rem;
+        }
+
+        .feature-item p { 
+            font-size: 1rem; 
+            color: #8c7b75; 
+        }
+
+        footer {
+            text-align: center; 
+            padding: 6rem 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .about-hero { margin: 5rem auto; }
+            .features-grid { grid-template-columns: 1fr; }
+            .about-content h1 { font-size: 2.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Collection</a>
+        <a href="thoughts.html">Our thoughts</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <section class="about-hero">
+        <div class="about-content">
+            <h1>Just a place for things we love</h1>
+            <p>Welcome to <strong>Favorite Pastries and Breads</strong>. This site isn't a shop or a big bakery; it’s basically just a digital scrapbook of all the treats that make our day a little better.</p>
+            <p>We wanted to create a spot to show off the bakes we’re proud of—from that perfectly golden crust to the way a kitchen smells when something is finally coming out of the oven. It's about the joy of making something by hand and sharing it with people who get it.</p>
+        </div>
+    </section>
+
+    <section class="mission-section">
+        <div class="mission-container">
+            <h2>Why we started this</h2>
+            <p>We’ve always thought that pastries are more than just food; they’re little moments of comfort. We built this space to keep all our favorites in one place—whether you’re here for the recipes or just to look at the photos.</p>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <h4>The Gallery</h4>
+                    <p>A simple collection of our favorite bakes, focused on the textures and details that make them special.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>The "How-To"</h4>
+                    <p>We’re sharing our process so you can try these out at home, without the confusing professional jargon.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Our thoughts</h4>
+                    <p>Every bake has a reason why we love it, and we’ve shared those memories in our "Thoughts" section.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p style="font-family: 'Playfair Display', serif; color: #b37d7d; font-size: 1.6rem; font-style: italic;">Every Bite, Feel The Light Inside</p>
+        <p style="font-size: 0.85rem; letter-spacing: 3px; text-transform: uppercase; color: #8c7b75; margin-top: 15px;">Favorite Pastries and Breads</p>
+    </footer>
+
+</body>
+</html>

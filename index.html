@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Pastries and Breads</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        body {
+            background: linear-gradient(135deg, #fff5f5 0%, #f7f3f0 100%);
+            color: #5a4a42;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        header { 
+            padding: 6rem 1rem 1rem;
+            text-align: center;
+            animation: slideIn 1s ease-out;
+        }
+
+        h1 { 
+            font-family: 'Playfair Display', serif;
+            color: #b37d7d; 
+            font-size: 3.8rem; 
+            font-weight: 700;
+            font-style: italic;
+        }
+
+        header p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: #8c7b75;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        nav { 
+            position: -webkit-sticky;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex; 
+            justify-content: center; 
+            padding: 1.5rem; 
+            margin: 2rem auto 0;
+            width: 100%;
+            background: rgba(255, 245, 245, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(232, 220, 216, 0.5);
+            border-bottom: 2px double #e8dcd8;
+            box-shadow: 0 4px 20px rgba(179, 125, 125, 0.05);
+            animation: slideIn 1s ease-out 0.2s backwards;
+        }
+
+        nav a { 
+            text-decoration: none; 
+            color: #b37d7d; 
+            margin: 0 25px; 
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        nav a:hover {
+            color: #5a4a42;
+            letter-spacing: 5px;
+        }
+
+        .container { 
+            max-width: 1200px; 
+            margin: 4rem auto; 
+            padding: 0 30px; 
+        }
+
+        .pastry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .pastry-card {
+            background: #ffffff;
+            border-radius: 40px 10px 40px 10px;
+            overflow: hidden;
+            border: 1px solid #f0e6e2;
+            text-align: center;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            animation: slideIn 0.8s ease-out backwards;
+            box-shadow: 10px 10px 20px rgba(179, 125, 125, 0.05);
+        }
+
+        .pastry-card:hover { 
+            transform: scale(1.03);
+            border-color: #b37d7d;
+            box-shadow: 15px 15px 30px rgba(179, 125, 125, 0.1);
+        }
+
+        .img-container { padding: 15px; }
+
+        .pastry-card img { 
+            width: 100%; 
+            height: 350px; 
+            object-fit: cover; 
+            display: block;
+            border-radius: 35px 5px 35px 5px;
+        }
+
+        .pastry-card h3 { 
+            font-family: 'Playfair Display', serif;
+            padding: 20px 20px 30px; 
+            color: #5a4a42; 
+            font-size: 1.6rem;
+            font-weight: 700;
+        }
+
+        /* Staggered animation delays */
+        .card-1 { animation-delay: 0.4s; }
+        .card-2 { animation-delay: 0.5s; }
+        .card-3 { animation-delay: 0.6s; }
+        .card-4 { animation-delay: 0.7s; }
+        .card-5 { animation-delay: 0.8s; }
+        .card-6 { animation-delay: 0.9s; } /* Delay for the new muffin card */
+
+        footer { 
+            text-align: center; 
+            padding: 6rem 1rem; 
+            margin-top: 5rem;
+            background: #fdfaf9;
+        }
+
+        .footer-text { 
+            font-family: 'Playfair Display', serif; 
+            color: #b37d7d;
+            font-size: 1.4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Our Favorite Pastries And Breads</h1>
+        <p> Every Bite, Feel The Light Inside </p>
+    </header>
+
+    <nav>
+        <a href="#">Collection</a>
+        <a href="thoughts.html">Our thoughts</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <div class="container">
+        <div class="pastry-grid">
+            
+            <a href="eclair.html" style="text-decoration: none; color: inherit;" class="card-1">
+                <div class="pastry-card">
+                    <div class="img-container">
+                        <img src="eclair.jpeg" alt="Eclair">
+                    </div>
+                    <h3>Eclair</h3>
+                </div>
+            </a>
+
+            <a href="creampuff.html" style="text-decoration: none; color: inherit;" class="card-2">
+                <div class="pastry-card">
+                    <div class="img-container">
+                        <img src="creampuff.jpeg" alt="Cream Puff">
+                    </div>
+                    <h3>Cream Puff</h3>
+                </div>
+            </a>
+
+            <a href="macaron.html" style="text-decoration: none; color: inherit;" class="card-3">
+                <div class="pastry-card">
+                    <div class="img-container">
+                        <img src="macaron.jpeg" alt="Macarons">
+                    </div>
+                    <h3>Macarons</h3>
+                </div>
+            </a>
+
+            <a href="cinnamon.html" style="text-decoration: none; color: inherit;" class="card-4">
+                <div class="pastry-card">
+                    <div class="img-container">
+                        <img src="cinnamon.jpeg" alt="Cinnamon Roll">
+                    </div>
+                    <h3>Cinnamon</h3>
+                </div>
+            </a>
+
+            <a href="cookie.html" style="text-decoration: none; color: inherit;" class="card-5">
+                <div class="pastry-card">
+                    <div class="img-container">
+                        <img src="cookie.jpeg" alt="Macadamia Cookie">
+                    </div>
+                    <h3>Macadamia Cookies</h3>
+                </div>
+            </a>
+
+            <a href="muffin.html" style="text-decoration: none; color: inherit;" class="card-6">
+                <div class="pastry-card">
+                    <div class="img-container">
+                        <img src="muffin.jpeg">
+                    </div>
+                    <h3>Chocolate Chip Muffins</h3>
+                </div>
+            </a>
+
+        </div>
+    </div>
+
+    <footer>
+        <p class="footer-text">Every Bite, Feel The Light Inside</p>
+        <p style="font-size: 0.75rem; margin-top: 15px; opacity: 0.5; letter-spacing: 3px; color: #5a4a42;">FAVOURITE BAKES 2026</p>
+    </footer>
+
+</body>
+</html>

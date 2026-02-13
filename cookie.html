@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Pastries and Breads - Macadamia Cookie</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        body {
+            background: linear-gradient(135deg, #fff5f5 0%, #f7f3f0 100%);
+            color: #5a4a42;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+        }
+
+        /* --- NAVIGATION --- */
+        nav { 
+            position: sticky; top: 0; z-index: 1000;
+            display: flex; justify-content: center; padding: 1.5rem; 
+            background: rgba(255, 245, 245, 0.85);
+            backdrop-filter: blur(12px); border-bottom: 2px double #e8dcd8;
+        }
+
+        nav a { 
+            text-decoration: none; color: #b37d7d; margin: 0 25px; 
+            font-size: 0.8rem; letter-spacing: 3px; text-transform: uppercase;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            max-width: 1100px; margin: 5rem auto; padding: 0 30px;
+            display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+            align-items: center; animation: fadeIn 1s ease-out;
+        }
+
+        .cookie-image img {
+            width: 100%; border-radius: 60px 10px 60px 10px;
+            box-shadow: 20px 20px 40px rgba(179, 125, 125, 0.1);
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif; font-size: 3.2rem;
+            color: #b37d7d; font-style: italic; margin-bottom: 20px;
+        }
+
+        /* --- DETAILS SECTION --- */
+        .details-container {
+            max-width: 1100px; margin: 0 auto 5rem; padding: 0 30px;
+            display: grid; grid-template-columns: 1fr 2fr; gap: 60px;
+            animation: fadeIn 1s ease-out 0.3s backwards;
+        }
+
+        h2 { 
+            font-family: 'Playfair Display', serif; color: #b37d7d;
+            margin-bottom: 1.5rem; font-size: 1.8rem;
+        }
+
+        .ingredients-box {
+            background: rgba(255, 255, 255, 0.5);
+            padding: 30px; border-radius: 20px;
+            border: 1px solid #f0e6e2;
+        }
+
+        .ingredients-list { list-style: none; }
+        .ingredients-list li {
+            padding: 10px 0; border-bottom: 1px solid #efe4e0;
+            font-size: 0.95rem; display: flex; justify-content: space-between;
+        }
+
+        .process-step { margin-bottom: 2rem; position: relative; padding-left: 40px; }
+        .process-step::before {
+            content: "•"; position: absolute; left: 0;
+            color: #b37d7d; font-size: 2rem; line-height: 1;
+        }
+        .process-step h4 {
+            font-family: 'Playfair Display', serif; color: #5a4a42;
+            font-size: 1.2rem; margin-bottom: 5px;
+        }
+
+        .back-nav { text-align: center; margin-bottom: 5rem; }
+        .back-btn {
+            text-decoration: none; color: #ffffff; background: #b37d7d;
+            padding: 15px 40px; border-radius: 30px 5px; text-transform: uppercase;
+            font-size: 0.8rem; letter-spacing: 2px; transition: 0.3s;
+        }
+        .back-btn:hover { background: #5a4a42; transform: translateY(-3px); }
+
+        @media (max-width: 768px) {
+            .hero, .details-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Gallery</a>
+        <a href="thoughts.html">Our thoughts</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <section class="hero">
+        <div class="cookie-image">
+            <img src="cookie.jpeg" alt="Macadamia Cookie">
+        </div>
+        <div>
+            <span style="letter-spacing: 3px; text-transform: uppercase; font-size: 0.8rem; color: #8c7b75;">Collection No. 05</span>
+            <h1>Macadamia Cookies</h1>
+            <p style="color: #6b5b54; font-size: 1.1rem; margin-bottom: 30px;">Our Macadamia Cookie is a buttery, soft-baked delight, featuring toasted Hawaiian macadamia nuts and white chocolate shards for a creamy, salty-sweet finish.</p>
+        </div>
+    </section>
+
+    <div class="details-container">
+        <aside class="ingredients-box">
+            <h2>Ingredients</h2>
+            <ul class="ingredients-list">
+                <li><span>Browned Butter</span> <span>150g</span></li>
+                <li><span>Macadamia Nuts</span> <span>120g</span></li>
+                <li><span>White Chocolate</span> <span>100g</span></li>
+                <li><span>Light Brown Sugar</span> <span>200g</span></li>
+                <li><span>Pastry Flour</span> <span>300g</span></li>
+                <li><span>Sea Salt</span> <span>1 tsp</span></li>
+            </ul>
+        </aside>
+
+        <main class="process-side">
+            <h2>The Process</h2>
+            
+            <div class="process-step">
+                <h4>01. Toasting the Nuts</h4>
+                <p>We slow-roast our macadamia nuts until they turn a pale gold, heightening their natural oils and crunch before they are roughly chopped and folded into the dough.</p>
+            </div>
+
+            <div class="process-step">
+                <h4>02. Cold Aging</h4>
+                <p>To achieve the perfect chewy texture, our dough is chilled for 48 hours. This allows the flour to fully hydrate and the butter flavors to deepen into a rich, toffee-like profile.</p>
+            </div>
+
+            <div class="process-step">
+                <h4>03. Hand-Scooping</h4>
+                <p>Each cookie is hand-scooped and topped with extra sea salt flakes. We bake them at a low temperature to ensure the centers stay soft while the edges develop a crisp, buttery snap.</p>
+            </div>
+        </main>
+    </div>
+
+    <div class="back-nav">
+        <a href="index.html" class="back-btn">Back to Collection</a>
+    </div>
+
+    <footer style="text-align: center; padding: 4rem 1rem; border-top: 1px solid #efe4e0;">
+        <p style="font-family: 'Playfair Display', serif; color: #b37d7d;">Every Bite, Feel The Light Inside</p>
+    </footer>
+
+</body>
+</html>

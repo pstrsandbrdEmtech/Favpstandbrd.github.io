@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Pastries and Breads</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        @keyframes slideInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        body {
+            background: linear-gradient(135deg, #fff5f5 0%, #f7f3f0 100%);
+            color: #5a4a42;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        header { 
+            padding: 6rem 1rem 1rem;
+            text-align: center;
+            animation: slideInDown 1s ease-out;
+        }
+
+        h1 { 
+            font-family: 'Playfair Display', serif;
+            color: #b37d7d; 
+            font-size: 3.8rem; 
+            font-weight: 700;
+            font-style: italic;
+        }
+
+        nav { 
+            position: sticky; top: 0; z-index: 1000;
+            display: flex; justify-content: center; padding: 1.5rem; 
+            background: rgba(255, 245, 245, 0.85);
+            backdrop-filter: blur(12px); border-bottom: 2px double #e8dcd8;
+            margin-bottom: 3rem;
+        }
+
+        nav a { 
+            text-decoration: none; color: #b37d7d; margin: 0 25px; 
+            font-size: 0.8rem; letter-spacing: 3px; text-transform: uppercase;
+            transition: 0.3s;
+        }
+        
+        nav a:hover { color: #5a4a42; letter-spacing: 5px; }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px 100px; }
+
+        /* CHANGED: Set to 1 column so cards have enough width to expand */
+        .thoughts-grid {
+            display: grid;
+            grid-template-columns: 1fr; 
+            gap: 50px;
+        }
+
+        .thought-card {
+            background: #ffffff;
+            border-radius: 60px 15px 60px 15px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            border: 1px solid #f0e6e2;
+            transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            cursor: pointer;
+            height: 400px;
+            box-shadow: 10px 10px 30px rgba(179, 125, 125, 0.05);
+            opacity: 0; 
+            animation: fadeInUp 0.8s forwards;
+        }
+
+        .person-img {
+            flex: 0 0 45%; /* Fixed width for image initially */
+            height: 100%;
+            object-fit: cover;
+            transition: all 0.6s ease;
+        }
+
+        .thought-text {
+            flex: 1; /* Takes up all remaining space */
+            padding: 40px 60px;
+            background: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            transition: all 0.6s ease;
+        }
+
+        /* Interaction Effect */
+        .thought-card:hover {
+            border-color: #b37d7d;
+            transform: translateY(-5px);
+            box-shadow: 20px 20px 40px rgba(179, 125, 125, 0.12);
+        }
+
+        /* Expands text area slightly on hover */
+        .thought-card:hover .person-img {
+            flex: 0 0 35%; 
+        }
+
+        .thought-text h3 {
+            font-family: 'Playfair Display', serif;
+            color: #b37d7d;
+            margin-bottom: 15px;
+            font-size: 2.2rem;
+            font-style: italic;
+        }
+
+        .thought-text p {
+            font-size: 1.15rem;
+            color: #6b5b54;
+            line-height: 1.8;
+        }
+
+        .card-1 { animation-delay: 0.1s; }
+        .card-2 { animation-delay: 0.2s; }
+        .card-3 { animation-delay: 0.3s; }
+        .card-4 { animation-delay: 0.4s; }
+        .card-5 { animation-delay: 0.5s; }
+        .card-6 { animation-delay: 0.6s; }
+
+        @media (max-width: 768px) {
+            .thought-card { 
+                flex-direction: column; 
+                height: auto; 
+                border-radius: 30px;
+            }
+            .person-img { flex: 0 0 300px; width: 100%; }
+            .thought-text { padding: 30px; text-align: center; }
+            .thought-card:hover .person-img { flex: 0 0 300px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Our Thoughts</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Collection</a>
+        <a href="thoughts.html">Our thoughts</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <div class="container">
+        <div class="thoughts-grid">
+            
+            <div class="thought-card card-1">
+                <img src="person1.jpeg" alt="Person 1" class="person-img">
+                <div class="thought-text">
+                    <h3>Eclair</h3>
+                    <p>"Éclair is my favorite because it has a light and airy pastry shell filled with smooth, creamy custard and topped with rich chocolate, making every bite soft, sweet, and satisfying."</p>
+                </div>
+            </div>
+
+            <div class="thought-card card-2">
+                <img src="person2.jpeg" alt="Person 2" class="person-img">
+                <div class="thought-text">
+                    <h3>Cream Puffs</h3>
+                    <p>"Cream puff are my favorite because its pastry is soft and light, and when you take a bite, the cold and sweet cream inside comes out."</p>
+                </div>
+            </div>
+
+            <div class="thought-card card-3">
+                <img src="person3.jpeg" alt="Person 3" class="person-img">
+                <div class="thought-text">
+                    <h3>Macadamia Love</h3>
+                    <p>"Macarons are my favorite because they are not just delicious, but also special and elegant. I love how they have a crispy shell on the outside and a soft, chewy texture inside."</p>
+                </div>
+            </div>
+
+            <div class="thought-card card-4">
+                <img src="person4.jpeg" alt="Person 4" class="person-img">
+                <div class="thought-text">
+                    <h3>Cinnamon Roll</h3>
+                    <p>"I like cinnamon because it has a sweet and warm flavor that makes food and drinks taste better. Its smell is also relaxing and reminds me of delicious desserts."</p>
+                </div>
+            </div>
+
+            <div class="thought-card card-5">
+                <img src="person5.jpeg" alt="Person 5" class="person-img">
+                <div class="thought-text">
+                    <h3>Macadamia Cookies</h3>
+                    <p>"I love macadamia cookie because it’s soft and chewy with rich, buttery flavor, and the macadamia nuts add a creamy crunch that makes every bite smooth."</p>
+                </div>
+            </div>
+
+            <div class="thought-card card-6">
+                <img src="person6.jpeg" alt="Person 6" class="person-img">
+                <div class="thought-text">
+                    <h3>Chocolate Chip Muffin</h3>
+                    <p>"I love muffins because they remind me of my childhood. Every time I see or smell a freshly baked muffin, it brings back happy memories of simple days."</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p style="text-align: center; padding: 4rem 1rem; font-family: 'Playfair Display', serif; color: #b37d7d; font-size: 1.4rem;">Every Bite, Feel The Light Inside</p>
+    </footer>
+
+</body>
+</html>
